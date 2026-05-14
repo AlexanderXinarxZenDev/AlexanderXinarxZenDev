@@ -15,15 +15,15 @@ I'm Alex. XZ Dev.
 - Git & GitHub
 
 ## Projects
-- =ZincLang
+- ZincLang
 - Flusk, MangoTemplate, WayWeb, Gary
 - Onigma Shell
 
 ## GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=AlexanderXinarxZenDev&show_icons=true&theme=tokyonight)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AlexanderXinarxZenDev&theme=tokyonight)
 
 ## Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlexanderXinarxZenDev&layout=compact&theme=tokyonight)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlexanderXinarxZenDev&theme=tokyonight)
 
 ## GitHub Streak
 ![GitHub Streak](https://streak-stats.demolab.com?user=AlexanderXinarxZenDev&theme=tokyonight)
