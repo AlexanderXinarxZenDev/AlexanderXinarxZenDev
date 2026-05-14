@@ -22,5 +22,11 @@ I'm Alex. XZ Dev.
 ## GitHub Stats
 ![Stats](https://github-readme-stats.vercel.app/api?username=AlexanderXinarxZenDev&show_icons=true&theme=tokyonight)
 
+## Top Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlexanderXinarxZenDev&layout=compact&theme=tokyonight)
+
+## GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=AlexanderXinarxZenDev&theme=tokyonight)
+
 ## Contact
 - GitHub: https://github.com/AlexanderXinarxZenDev
